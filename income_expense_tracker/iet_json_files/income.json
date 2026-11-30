@@ -102,5 +102,15 @@
         "comments": [
             "finders keepers"
         ]
+    },
+    {
+        "income_id": "INC-0010",
+        "name": "gyufy",
+        "amount": 8787.0,
+        "mode_of_payment": "cash",
+        "category_of_income": "stocks",
+        "timestamp": "2026-11-27T10:35:53.849779",
+        "receipt": null,
+        "comments": []
     }
 ]

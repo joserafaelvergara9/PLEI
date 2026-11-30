@@ -1,3 +1,134 @@
 [
-    
+    {
+        "report_id": "FIN-0001",
+        "range_of_time": [
+            "2026-11-24T00:00:00",
+            "2026-11-27T23:59:59.999999"
+        ],
+        "total_income": 15437.23,
+        "total_expenses": 6000.0,
+        "gain_or_loss": "gain",
+        "income_description": "",
+        "expenses_description": "",
+        "income_transactions": [
+            {
+                "name": "found 50",
+                "amount": 50.0,
+                "mode_of_payment": "cash",
+                "timestamp": "2026-11-24 14:06:24.109940",
+                "receipt": null,
+                "comments": [
+                    "found on the road within a hidden compartment of a telephone pole"
+                ],
+                "income_id": "INC-0005",
+                "category_of_income": "gift"
+            },
+            {
+                "name": "commission 11.24",
+                "amount": 300.0,
+                "mode_of_payment": "paypal",
+                "timestamp": "2026-11-24 14:38:33.323995",
+                "receipt": null,
+                "comments": [
+                    "small commission"
+                ],
+                "income_id": "INC-0006",
+                "category_of_income": "salary"
+            },
+            {
+                "name": "expropriated funds from brother",
+                "amount": 5500.23,
+                "mode_of_payment": "credit",
+                "timestamp": "2026-11-24 17:02:46.702753",
+                "receipt": null,
+                "comments": [],
+                "income_id": "INC-0007",
+                "category_of_income": "bonus"
+            },
+            {
+                "name": "JAQ",
+                "amount": 300.0,
+                "mode_of_payment": "cash",
+                "timestamp": "2026-11-26 12:04:59.423616",
+                "receipt": null,
+                "comments": [],
+                "income_id": "INC-0008",
+                "category_of_income": "gift"
+            },
+            {
+                "name": "i found 500 pesos on the side of the road",
+                "amount": 500.0,
+                "mode_of_payment": "cash",
+                "timestamp": "2026-11-26 18:30:17.506986",
+                "receipt": null,
+                "comments": [
+                    "finders keepers"
+                ],
+                "income_id": "INC-0009",
+                "category_of_income": "gift"
+            },
+            {
+                "name": "gyufy",
+                "amount": 8787.0,
+                "mode_of_payment": "cash",
+                "timestamp": "2026-11-27 10:35:53.849779",
+                "receipt": null,
+                "comments": [],
+                "income_id": "INC-0010",
+                "category_of_income": "stocks"
+            }
+        ],
+        "expense_transactions": [
+            {
+                "name": "debt payment",
+                "amount": 5000.0,
+                "mode_of_payment": "cash",
+                "timestamp": "2026-11-24 11:44:33.530303",
+                "receipt": null,
+                "comments": [],
+                "expense_id": "EXP-0005",
+                "category_of_payment": "debt",
+                "quantity": 1
+            },
+            {
+                "name": "food 11.24",
+                "amount": 1000.0,
+                "mode_of_payment": "qrph",
+                "timestamp": "2026-11-24 13:04:19.381998",
+                "receipt": null,
+                "comments": [],
+                "expense_id": "EXP-0006",
+                "category_of_payment": "food",
+                "quantity": 1
+            }
+        ],
+        "pie_charts": [
+            {
+                "chart_id": "PIE-0001",
+                "attribute": "category_of_payment",
+                "percentages": {
+                    "debt": 83.33333333333334,
+                    "food": 16.666666666666664
+                }
+            },
+            {
+                "chart_id": "PIE-0001",
+                "attribute": "mode_of_payment",
+                "percentages": {
+                    "cash": 83.33333333333334,
+                    "qrph": 16.666666666666664
+                }
+            },
+            {
+                "chart_id": "PIE-0001",
+                "attribute": "category_of_income",
+                "percentages": {
+                    "gift": 5.506169176724063,
+                    "salary": 1.943353827079081,
+                    "bonus": 35.62964340105058,
+                    "stocks": 56.92083359514628
+                }
+            }
+        ]
+    }
 ]
