@@ -308,16 +308,86 @@ python pie_chart.py
 ```
 
 ### Manual Test Cases
-Fill in the observed result and PASS or FAIL after running each test.
 
-### T1: -
-Action: -
+### T1: - Add a Transaction 
+Expected Result: - Transaction is successfully added to transaction history.
 
-Expected Result: -
+Observed Result: - Transaction is successfully added to transaction history.
 
-Observed Result: -
+#### PASS
 
-#### [PASS / FAIL]
+### T2: - Delete a Transaction
+Expected Result: - Transaction is successfully removed from transaction history.
+
+Observed Result: - Transaction is successfully removed from transaction history.
+
+#### PASS
+
+
+### T3: -  Search for a Transaction by ID
+Expected Result: - The correct transaction is displayed.
+
+Observed Result: - The correct transaction is displayed.
+
+
+#### PASS
+
+
+### T4: - Add a Valid Expense Category
+Expected Result: - Expense category is successfully added to list of valid categories.
+
+Observed Result: - Expense category is successfully added to list of valid categories.
+
+#### PASS
+
+
+### T5: - Display Transactions after Applying the Filter
+Expected Result: - Only the right transactions are shown after applying the filter.
+
+Observed Result: - Only the right transactions are shown after applying the filter.
+
+#### PASS
+
+
+### T6: - Export Transaction History to JSON
+Expected Result: - Transaction history is successfully exported in the right format.
+
+Observed Result: - Transaction history is successfully exported in the right format.
+
+#### PASS
+
+
+### T7: - Generate Financial Report
+Expected Result: - A financial report is successfully created with correct accurate details.
+
+Observed Result: - A financial report is successfully created with correct accurate details.
+
+#### PASS
+
+
+### T8: - View Pie Chart
+Expected Result: - Pie Chart is displayed successfully without issues.
+
+Observed Result: - Pie Chart is displayed successfully without issues.
+
+#### PASS
+
+
+### T9: - Export a Financial Report
+Expected Result: - Financial Report is exported successfully in the correct format.
+
+Observed Result: - Financial Report is exported successfully in the correct format.
+
+#### PASS
+
+
+### T10: - Enter invalid menu choices
+Expected Result: - Input is rejected.
+
+Observed Result: - Input is rejected.
+
+#### PASS
+
 
 ## (10) SAMPLE CREDENTIALS
 Not applicable. The program has no login, accounts, or passwords, and is used by one person on one computer.
