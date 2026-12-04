@@ -432,6 +432,8 @@ We used an AI assistant (Claude, by Anthropic) as a learning aid for this projec
 - [GABRIEL POLINAR] - [Back End Developer]
 - [NATHAN SECJADAS] - [Back End Developer / Project Lead]
 - [RAFFY VERGARA] - [Back End Developer / Integration Lead]
+*A note: while Llanes and Bernardo do not show up as contributors in the GitHub proper, they did contribute code, and other members just put them into the repository; Vergara for Llanes' Code and Secjadas for Bernardo's code. Please take a look at the commits to see where this was accomplished. 
+
 
 Course: IT121AL - Computer Programming 2
 Instructor: Mr. Joel Ballesteros
