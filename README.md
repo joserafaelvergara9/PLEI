@@ -429,9 +429,9 @@ We used an AI assistant (Claude, by Anthropic) as a learning aid and tool for th
 ## (13) AUTHORS
 - [BEE BERNARDO] - [Front-End Developer / Technical Documentarian]
 - [ISABEL LLANES] - [Front End Developer / Technical Documentarian]
-- [GABRIEL POLINAR] - [Back End Developer]
-- [NATHAN SECJADAS] - [Back End Developer / Project Lead]
-- [RAFFY VERGARA] - [Back End Developer / Integration Lead]
+- [GABRIEL POLINAR] - [Back End Developer / Technical Documentarian]
+- [NATHAN SECJADAS] - [Back End Developer / Project Lead / Integrator]
+- [RAFFY VERGARA] - [Back End Developer / Integration Lead / Technical Documentarian]
 
 *A note: while Llanes and Bernardo do not show up as contributors in the GitHub proper, they did contribute code, and other members just put them into the repository; Vergara for Llanes' Code and Secjadas for Bernardo's code. Please take a look at the commits to see where this was accomplished. 
 
