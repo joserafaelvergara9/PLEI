@@ -406,7 +406,7 @@ Sample data for trying the program out:
 Add the categories groceries, food, utilities, and transportation (expense), and salary and gifts (income) with option 8 before adding the transactions. Then generate a report from the first of the current month to today.
 
 ## (11) AI USAGE DISCLOSURE
-We used an AI assistant (Claude, by Anthropic) as a learning aid and tool for this project. We used it for for learning more about matplotlib, sys, os, datetime, and pathlib modules. We also utilized it for bugfixing and suggestions for refactoring certain inefficiencies within the code. Otherwise, we wrote the code via our own knowledge, class resources, and Google searches. All AI output was checked and understood before it was used.
+We used an AI assistant (Claude, by Anthropic) as a learning aid and tool for this project. We used it for learning more about matplotlib, sys, os, datetime, and pathlib modules. We also utilized it for bug fixing and suggestions for refactoring certain inefficiencies within the code. Otherwise, we wrote the code via our own knowledge, class resources, and Google searches. All AI output was checked and understood before it was used.
 
 ## (12) KNOWN LIMITATIONS
 1. One user at a time - There is no protection against two copies of the program running at once.
@@ -432,6 +432,7 @@ We used an AI assistant (Claude, by Anthropic) as a learning aid and tool for th
 - [GABRIEL POLINAR] - [Back End Developer]
 - [NATHAN SECJADAS] - [Back End Developer / Project Lead]
 - [RAFFY VERGARA] - [Back End Developer / Integration Lead]
+
 *A note: while Llanes and Bernardo do not show up as contributors in the GitHub proper, they did contribute code, and other members just put them into the repository; Vergara for Llanes' Code and Secjadas for Bernardo's code. Please take a look at the commits to see where this was accomplished. 
 
 
